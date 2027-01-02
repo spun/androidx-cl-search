@@ -1,6 +1,6 @@
 import Image from "next/image";
 import styles from "./page.module.css";
-import { prefix } from "../../../prefix"
+import { prefix } from "@/lib/prefix"
 
 export default function Default() {
   return (
